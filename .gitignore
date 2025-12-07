@@ -1,0 +1,87 @@
+# Ignore compiled class files
+*.class
+
+# Ignore log files
+*.log
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE-specific files
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+*~
+
+# Ignore Maven build directory
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# Ignore Gradle build directory
+build/
+.gradle/
+
+# Ignore sensitive configuration files
+application.properties
+application-*.properties
+
+# Keep the template/example file
+!application.properties.example
+
+# Ignore test-related files
+test_*.ps1
+test_*.bat
+*.bat
+
+# Ignore documentation/notes that shouldn't be public
+other/
+notes/
+docs/private/
+GITHUB_DEPLOYMENT_GUIDE.md
+
+# Ignore dependency directories
+node_modules/
+bower_components/
+
+# Ignore package files
+*.jar
+*.war
+*.ear
+
+# Ignore Spring Boot specific
+HELP.md
+.springBeans
+
+# Ignore generated sources
+generated-sources/
+generated-test-sources/
+
+# Ignore temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# Ignore environment-specific files
+.env
+.env.local
+.env.*.local
+
+# Ignore database files (if using local DB)
+*.db
+*.sqlite
+*.sqlite3
+
+# Ignore certificate files
+*.p12
+*.jks
+*.pem
+*.key
+*.crt
+

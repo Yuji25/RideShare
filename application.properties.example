@@ -1,0 +1,29 @@
+# Application Name
+spring.application.name=rideshare
+
+# Server Configuration
+server.port=8081
+
+# MongoDB Configuration
+# IMPORTANT: Replace with your own MongoDB Atlas connection string
+# Format: mongodb+srv://<username>:<password>@<cluster-url>/<database-name>
+spring.data.mongodb.uri=mongodb+srv://YOUR_USERNAME:YOUR_PASSWORD@YOUR_CLUSTER.mongodb.net/RideShare
+spring.data.mongodb.database=RideShare
+
+# JWT Configuration
+# IMPORTANT: Change this secret key! Must be at least 64 characters for HS512
+jwt.secret=CHANGE_THIS_TO_YOUR_OWN_SUPER_SECRET_KEY_AT_LEAST_64_CHARACTERS_LONG
+jwt.expiration=86400000
+
+# Active Profile
+spring.profiles.active=dev
+
+# Logging Configuration
+logging.level.org.springframework.web=INFO
+logging.level.org.example.rideshare=DEBUG
+logging.level.org.springframework.data.mongodb=DEBUG
+
+# MongoDB Connection Pool Settings
+spring.data.mongodb.socket-keep-alive=true
+spring.data.mongodb.auto-index-creation=true
+
